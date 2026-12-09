@@ -1,0 +1,33 @@
+<div class="app-shell">
+  <a class="visually-hidden-focusable skip-link" href="#main-content">Aller au contenu</a>
+
+  <header class="app-header border-bottom">
+    <nav class="container d-flex align-items-center justify-content-between flex-wrap gap-3 py-3"
+         aria-label="Navigation principale">
+      <a class="brand d-inline-flex align-items-center gap-2 text-decoration-none" routerLink="/home"
+         aria-label="Inset, accueil">
+        <span class="brand-mark"><i class="bi bi-box-seam" aria-hidden="true"></i></span>
+        <span>inset<span class="brand-dot">.</span></span>
+      </a>
+      <div class="nav-links d-flex gap-2">
+        <a class="nav-item-link" routerLink="/home" routerLinkActive="is-active"
+           ariaCurrentWhenActive="page">
+          <i class="bi bi-house-door" aria-hidden="true"></i> Accueil
+        </a>
+        <a class="nav-item-link" routerLink="/products" routerLinkActive="is-active"
+           ariaCurrentWhenActive="page">
+          <i class="bi bi-grid" aria-hidden="true"></i> Produits
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container flex-grow-1 py-4 py-md-5" tabindex="-1">
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer class="container d-flex flex-wrap justify-content-between gap-2 py-4 border-top small text-muted-inset">
+    <span>Inset · Catalogue de produits</span>
+    <span>Chaque produit à sa place.</span>
+  </footer>
+</div>

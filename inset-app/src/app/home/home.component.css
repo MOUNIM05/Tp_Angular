@@ -1,0 +1,25 @@
+.hero {
+  background: #eef3e9;
+}
+
+.hero h1 {
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+
+.hero .lead {
+  max-width: 34rem;
+}
+
+.hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 13rem;
+  height: 13rem;
+  border-radius: 2.75rem;
+  background: #dce8d5;
+  color: var(--inset-green);
+  font-size: 6.5rem;
+  transform: rotate(-8deg);
+}

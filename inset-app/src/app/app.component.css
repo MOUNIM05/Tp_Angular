@@ -1,0 +1,57 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.app-header {
+  background: #fff;
+}
+
+.brand {
+  color: var(--inset-ink);
+  font-size: 1.75rem;
+  font-weight: 750;
+  letter-spacing: -0.08em;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 0.75rem;
+  background: var(--inset-green);
+  color: white;
+  font-size: 1.2rem;
+}
+
+.brand-dot {
+  color: var(--inset-green);
+}
+
+.nav-item-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: 0.65rem;
+  color: var(--inset-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-item-link:hover,
+.nav-item-link.is-active {
+  background: #eaf1e9;
+  color: var(--inset-green);
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  padding: 0.75rem;
+  background: #fff;
+}
